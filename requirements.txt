@@ -1,0 +1,9 @@
+websockets
+pyaudio
+RealtimeSTT
+torch
+google-genai
+python-weather
+googlemaps
+python-dotenv
+Flask
