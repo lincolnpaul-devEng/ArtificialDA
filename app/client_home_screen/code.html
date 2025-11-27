@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ServiceConnect Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4A90E2",
+                        "accent-orange": "#F5A623",
+                        "accent-teal": "#50E3C2",
+                        "text-primary": "#333333",
+                        "text-secondary": "#888888",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#101922",
+                        "card-light": "#F4F4F8",
+                        "card-dark": "#1A242E",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden" style="max-width: 480px; margin: auto;">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex flex-col items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm pt-4">
+<div class="flex items-center px-4 pb-2 justify-between w-full">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">
+                        apps
+                    </span>
+</div>
+<h1 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-tight flex-1 text-center">ServiceConnect</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-primary dark:text-white">
+<span class="material-symbols-outlined">
+                            notifications
+                        </span>
+</button>
+</div>
+</div>
+</div>
+<!-- AI Concierge Search Bar -->
+<div class="px-4 py-3 sticky top-[72px] z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<label class="flex flex-col min-w-40 h-14 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-text-secondary flex bg-card-light dark:bg-card-dark items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">
+                            search
+                        </span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-text-primary dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-card-light dark:bg-card-dark h-full placeholder:text-text-secondary px-4 border-l-0 pl-2 text-base font-normal leading-normal" placeholder="What service do you need today?" value=""/>
+<button class="flex items-center justify-center px-4 bg-card-light dark:bg-card-dark rounded-r-xl text-text-secondary">
+<span class="material-symbols-outlined">
+                            mic
+                        </span>
+</button>
+</div>
+</label>
+</div>
+<!-- Service Stories Carousel -->
+<div class="w-full overflow-hidden px-4 py-3">
+<div class="flex min-h-min flex-row items-start justify-start gap-4">
+<div class="flex flex-col justify-center gap-2 w-[72px] text-center shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full border-2 border-primary" data-alt="Abstract image for Home &amp; Garden category" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYoBxxx5T_Nhqnt98lr_St_kzHJZZh5TGOLJTxrr5Fhh4vIJTeRPXyznvHRKNjbqfUkwtg2gY8Aau4SJzddUp1dJsdCydpLvzX4FetxU21USSijkjL8dd6hrIzRskBKsXfR0F0pxCrtkE5u_FmBeYLlTWPivEQTfrsGvdbltKvHGc7QL2ray-ObCMI658rVeKmG_ZU7ZZAdutjYKWTNcWEpnUHtbRvOgy63zBqRJI1XQyBgk3xau_Rk0BT7Vo3KrLMr55AGW6f4A");'></div>
+<p class="text-text-primary dark:text-white text-xs font-medium leading-normal">Home &amp; Garden</p>
+</div>
+<div class="flex flex-col justify-center gap-2 w-[72px] text-center shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Abstract image for Wellness &amp; Beauty category" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5UTJdkJxX3P-AoSGaONYqEh_HjmsbbJXPcDOE9gPIs09NqN-5HaotEII81rfOtz7sdWJt5yqpWT08m89Qu4tQbgw7g2hztJzlkSnmOBomwFHurtIobkz9ekV-8C2qQOQBRaiZ4AqsoKISnd-QsEuy9Pc_1g2T0mUySIZMujElRCeSp0HYImn55oK_acjhmfS_blONx0KDfBGMUgUQD8ZN-ZC4LJhaoZINRhRGc473khi4fPiZVRkRVRVBkLBIQNbah4_yw9ahfw");'></div>
+<p class="text-text-primary dark:text-white text-xs font-medium leading-normal">Wellness &amp; Beauty</p>
+</div>
+<div class="flex flex-col justify-center gap-2 w-[72px] text-center shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Abstract image for Tutoring category" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKCxE67BFmfcgFDFj8O-vc_TzA_4fKvxHekefiZVr3HSlRGbpymFeYkS2-fd8cR0gOqMuNFMETvEG3VXMSArFa8ZudSdD3iqZaIvlj2lMqgd7H-GHJ47rJFqmM8vT2L6a6ZHcSPWZIU9IX8a_YOdnXHpmir4B3X0KglBXT0FEBwnX7VS1PNiiujYEP0KD6bikrkVlOl8JEtwYi709Y_1_8fIOuueagYlItkEXX9pOHZPhASgCj0V6-zLCFWK8ZXrTlsnjrBuqAww");'></div>
+<p class="text-text-primary dark:text-white text-xs font-medium leading-normal">Lessons &amp; Tutoring</p>
+</div>
+<div class="flex flex-col justify-center gap-2 w-[72px] text-center shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Abstract image for Events category" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAsqRIF9nIJuXF8nRuv_l_I9OfAk5vwW4Gtm7acjr1_AFzYv2onmrw2aa3owV3TblCAO_TwBFrXWJX4Gq8RJvoFRIneuAhmpZpTm_AskhYclHTSwHriGiF_vBtWbidrS6boZI28epBM9KGU1WwRsI9cw_PREYT31ETG5SM4oTWOzelgk6DXbunPSYMnhh7l_i9SZqKG1gaZRF2oa4qjMHFyoBeeRH4I8ZoUYq6S2MQnabez_Mybo695LyuVhDyBA3sZWNQLcIpmZA");'></div>
+<p class="text-text-primary dark:text-white text-xs font-medium leading-normal">Events</p>
+</div>
+<div class="flex flex-col justify-center gap-2 w-[72px] text-center shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-full" data-alt="Abstract image for Tech Support category" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbcwRrGoQ0PDb7CT6kfK6ZCwBgr3CF6sqFJWMhsToLkyoMDLe_iqtvSk23nXvQVrSh2LWk7Sfxl-sIIlGKjcrrVOs4le4TIm0rGqA6DGBWe1cOre8KLxC6_jIKSUWaxeoWqM2mbqdblCrorhGP3BOgAfRHhNrR0FyfYN57m47FK1q2CH5A9PgsnkNkkPOC0ONCg0a88mgnTCM-Njz5T6PDxhorZ9iMteZrFKm_n9GdoGbvUndFNViuYPhDQxU0E-GnCn8FkEUAGQ");'></div>
+<p class="text-text-primary dark:text-white text-xs font-medium leading-normal">Tech Support</p>
+</div>
+</div>
+</div>
+<!-- Opportunity Heatmap Preview Card -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl overflow-hidden shadow-lg bg-card-light dark:bg-card-dark">
+<div class="w-full bg-center bg-no-repeat aspect-[2/1] bg-cover relative" data-alt="Stylized heatmap of a local area with bright spots in orange and teal." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWcYXiZJFmySO8HiFrz7JIMcV6u2hF84mWfo78YJtPiQA5ge-rH0iwOpBOTxhzuTYG3bce-HMpe78PhgMLetlDA0MTTW7N1MhIlZV-BpT3HFoyPJK8I_rn21Aw8_8gEKszL0oudF5Q8OthOIkT6xWdhF_4APglJ7Do-uoq6Z6KjNJN-uknkaWC12mGzkkWLYmW_BNQMopyHRuDw9thy573ZYSnbgqFSebmoWO74RAfK6GW0n8HcJ4cQA3SN5dfEsTCKwzZ8qsBYQ");'>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="text-text-primary dark:text-white text-lg font-bold leading-tight">High Demand for Landscaping</p>
+<div class="flex items-center gap-3 justify-between">
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal flex-1">Tap to see where services are needed most in your area right now.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-medium leading-normal shadow-md">
+<span class="truncate">Explore Live Demand</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Trending Services Section -->
+<h2 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-tight px-4 pb-2 pt-4">Trending Services</h2>
+<div class="w-full overflow-hidden pl-4 py-3">
+<div class="flex min-h-min flex-row items-stretch justify-start gap-3">
+<div class="flex flex-col items-center justify-center gap-3 p-4 rounded-xl bg-card-light dark:bg-card-dark w-32 text-center shrink-0">
+<div class="flex items-center justify-center size-12 rounded-full bg-accent-teal/20 text-accent-teal"><span class="material-symbols-outlined text-3xl">cleaning_services</span></div>
+<p class="text-text-primary dark:text-white text-sm font-semibold leading-normal">House Cleaning</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-3 p-4 rounded-xl bg-card-light dark:bg-card-dark w-32 text-center shrink-0">
+<div class="flex items-center justify-center size-12 rounded-full bg-accent-orange/20 text-accent-orange"><span class="material-symbols-outlined text-3xl">fitness_center</span></div>
+<p class="text-text-primary dark:text-white text-sm font-semibold leading-normal">Personal Training</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-3 p-4 rounded-xl bg-card-light dark:bg-card-dark w-32 text-center shrink-0">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary"><span class="material-symbols-outlined text-3xl">pets</span></div>
+<p class="text-text-primary dark:text-white text-sm font-semibold leading-normal">Dog Walking</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-3 p-4 rounded-xl bg-card-light dark:bg-card-dark w-32 text-center shrink-0">
+<div class="flex items-center justify-center size-12 rounded-full bg-accent-teal/20 text-accent-teal"><span class="material-symbols-outlined text-3xl">handyman</span></div>
+<p class="text-text-primary dark:text-white text-sm font-semibold leading-normal">Handyman</p>
+</div>
+</div>
+</div>
+<!-- Recommended Providers Section -->
+<h2 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-tight px-4 pb-3 pt-5">Recommended For You</h2>
+<div class="flex flex-col gap-3 px-4 pb-24">
+<!-- Provider Card 1 -->
+<div class="flex items-center gap-4 p-3 rounded-xl bg-card-light dark:bg-card-dark shadow-sm">
+<img class="size-16 rounded-full object-cover" data-alt="Profile picture of Jane Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-He2OHbWfKlFX28FIQxATKMP7BwkBb2TJWbH4TMHbIw_JBhdnilOUHiBC7p5hfyodh9JZqiElGwv0gfUvdox0ACG_unLsQVGoz1qFVCTBpgN8Lg6CJpqge57MMeeeAjLSytve2VdBTtfwFeE3B98gQ7HhQu2elllB3iVDx8Hd62z7iLMFtiP-frjBRnS5YDRNHNdb4Q3nlbZdvr_P6woAVYuybSyLyADiytNFBOqosgt1Iq81OeMvYJ6QS_W-LcL8ykJ0GqH-Eg"/>
+<div class="flex-1">
+<p class="font-bold text-text-primary dark:text-white">Jane Doe</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">House Cleaning</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-accent-orange text-base !font-bold" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-sm font-semibold text-text-primary dark:text-white">4.9 <span class="font-normal text-text-secondary dark:text-gray-400">(128)</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-medium text-text-secondary dark:text-gray-400">0.5 mi away</p>
+</div>
+</div>
+<!-- Provider Card 2 -->
+<div class="flex items-center gap-4 p-3 rounded-xl bg-card-light dark:bg-card-dark shadow-sm">
+<img class="size-16 rounded-full object-cover" data-alt="Profile picture of John Smith" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr0OEudsFYRnJ8kTXlfHJw5qw_x-1-Q4g-ppCNc_8AnmwI1InoxQsIHsZQsulMdemrU7r4KfVrtl0qFOgUZc-v7ajR4zbVB7lZYzBthCsUeONGOYdEvB1qvbp5FZxywJdYNR49dcdpojq_8wDkhrLvgpI2xbkpCTW7llhP8nQ-exp-fjvtO_Yrmhkh9JNE6ZoEASuR2rUX-XnjLzrGs8xa1kvCcc9MYIE8CjXvjW5_aeNrsN-b9BijHU3aP7AeoGwFZ2tX4lYIoQ"/>
+<div class="flex-1">
+<p class="font-bold text-text-primary dark:text-white">John Smith</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Personal Trainer</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-accent-orange text-base !font-bold" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-sm font-semibold text-text-primary dark:text-white">5.0 <span class="font-normal text-text-secondary dark:text-gray-400">(97)</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-medium text-text-secondary dark:text-gray-400">1.2 mi away</p>
+</div>
+</div>
+<!-- Provider Card 3 -->
+<div class="flex items-center gap-4 p-3 rounded-xl bg-card-light dark:bg-card-dark shadow-sm">
+<img class="size-16 rounded-full object-cover" data-alt="Profile picture of Emily White" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQlWn6xgGj8W_0gQilpznD87_CM8sWLDROgZ-DbjqoL7iciJtkm0IJz_WYHXFLQZ25pYGHOCdleI4iDfiMpArA_Pa9j4V_DvAnwvmv_fvqldhNnI6wGZkzNeWjNMoEXYQrhu71nudPgrgEgxJG_yn9te9K5pJzJ5B_BqcPERgBml_2ZUnSjmnctBdpYJ3x4iYdawj7tdqeWr9NdJpvQuEzJoRccvSuG2osdGgkGk9quEBrSCSQzJc9wtdv7jxEqGvWfoO77rfiyw"/>
+<div class="flex-1">
+<p class="font-bold text-text-primary dark:text-white">Emily White</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Gardening &amp; Landscaping</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-accent-orange text-base !font-bold" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-sm font-semibold text-text-primary dark:text-white">4.8 <span class="font-normal text-text-secondary dark:text-gray-400">(210)</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-sm font-medium text-text-secondary dark:text-gray-400">2.1 mi away</p>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-700" style="max-width: 480px; margin: auto;">
+<div class="flex justify-around items-center h-full px-2">
+<div class="flex flex-col items-center justify-center text-primary w-1/4">
+<span class="material-symbols-outlined !text-3xl" style="font-variation-settings: 'FILL' 1;">home</span>
+<p class="text-xs font-bold">Home</p>
+</div>
+<div class="flex flex-col items-center justify-center text-text-secondary dark:text-gray-400 w-1/4">
+<span class="material-symbols-outlined !text-3xl">calendar_month</span>
+<p class="text-xs">Bookings</p>
+</div>
+<div class="flex flex-col items-center justify-center text-text-secondary dark:text-gray-400 w-1/4">
+<span class="material-symbols-outlined !text-3xl">chat_bubble</span>
+<p class="text-xs">Messages</p>
+</div>
+<div class="flex flex-col items-center justify-center text-text-secondary dark:text-gray-400 w-1/4">
+<span class="material-symbols-outlined !text-3xl">person</span>
+<p class="text-xs">Profile</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

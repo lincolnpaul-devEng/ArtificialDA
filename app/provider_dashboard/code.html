@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4A90E2",
+              "accent": "#50E3C2",
+              "background-light": "#F4F6F8",
+              "background-dark": "#101922",
+              "text-primary-light": "#1D1D1F",
+              "text-primary-dark": "#F4F6F8",
+              "text-secondary-light": "#8A8A8F",
+              "text-secondary-dark": "#A0AEC0",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1A202C",
+              "border-light": "#E2E8F0",
+              "border-dark": "#2D3748",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative mx-auto flex min-h-screen w-full max-w-md flex-col group/design-root overflow-x-hidden pb-32">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Provider's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaKMNsBpBeLeimbwrV-kWUEXH5lcEog7WTYgT7pClz4x5Gl5qGCK6PdLf65EdUmpBZYq3oEtbd0oxXFBep1l6BpMxgsDlyua9roFFTm2gO7RNJ2m_BMgN084NRAJaQQ3iuVEb1817w7yqa9ZjzfmfstBfrHbBtK7Bccx-z0AQ6WVdiNSBtPKWzFjH4OiR9tiE6z9P6O2j6vCdvvsqPx_PM1L5CQUALJOlXopN1sYuDNIVgktklj_kRDQgRTr4Xo6N05HQnWy1yFA");'></div>
+</div>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Hello, Alex!</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-text-primary-light dark:text-text-primary-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark" style="font-size: 28px;">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex-grow">
+<!-- Charts Card -->
+<div class="flex flex-wrap gap-4 px-4 py-4">
+<div class="flex min-w-72 flex-1 flex-col gap-2 rounded-xl bg-card-light dark:bg-card-dark p-6 shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-medium leading-normal">This Week's Earnings</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-[32px] font-bold leading-tight truncate">$850.75</p>
+<div class="flex gap-1 items-center">
+<span class="material-symbols-outlined text-accent" style="font-size: 20px;">trending_up</span>
+<p class="text-accent text-base font-medium leading-normal">+15.2%</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal ml-1">vs. last week</p>
+</div>
+<div class="flex min-h-[140px] flex-1 flex-col gap-8 py-4">
+<svg fill="none" height="118" preserveaspectratio="none" viewbox="-3 0 478 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 119C344.923 119 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 109C453.846 109 453.846 25 472 25" stroke="#4A90E2" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-gray-200 dark:bg-gray-700 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light has-[:checked]:dark:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Upcoming Jobs</span>
+<input checked="" class="invisible w-0" name="job_type_toggle" type="radio" value="Upcoming Jobs"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light has-[:checked]:dark:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light has-[:checked]:dark:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Recent Jobs</span>
+<input class="invisible w-0" name="job_type_toggle" type="radio" value="Recent Jobs"/>
+</label>
+</div>
+</div>
+<!-- Job List -->
+<div class="flex flex-col gap-3 px-4 py-2">
+<!-- List Item 1 -->
+<div class="flex gap-4 bg-card-light dark:bg-card-dark p-4 justify-between rounded-xl shadow-sm">
+<div class="flex items-start gap-4">
+<div class="text-text-primary-light dark:text-text-primary-dark flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-primary">cleaning_services</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Kitchen Deep Clean</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Today, 4:00 PM - 6:00 PM</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Jane Doe</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center flex-col">
+<div class="size-3 rounded-full bg-accent"></div>
+<p class="text-accent text-xs font-medium mt-1">Confirmed</p>
+</div>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex gap-4 bg-card-light dark:bg-card-dark p-4 justify-between rounded-xl shadow-sm">
+<div class="flex items-start gap-4">
+<div class="text-text-primary-light dark:text-text-primary-dark flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-primary">window</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Window Washing</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Tomorrow, 9:00 AM - 11:00 AM</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">John Smith</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex size-7 items-center justify-center flex-col">
+<div class="size-3 rounded-full bg-accent"></div>
+<p class="text-accent text-xs font-medium mt-1">Confirmed</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Performance Metrics -->
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold px-4 pt-6 pb-2">Your Performance</h3>
+<div class="grid grid-cols-2 gap-4 px-4">
+<!-- Metric Card 1 -->
+<div class="flex flex-col gap-2 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">star</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium">Average Rating</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold">4.9/5.0</p>
+</div>
+<!-- Metric Card 2 -->
+<div class="flex flex-col gap-2 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">task_alt</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium">Jobs Completed</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold">12</p>
+</div>
+<!-- Metric Card 3 -->
+<div class="flex flex-col gap-2 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">schedule</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium">Response Time</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold">25 min</p>
+</div>
+<!-- Metric Card 4 -->
+<div class="flex flex-col gap-2 rounded-xl bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">check_circle</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium">Completion Rate</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold">98%</p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="grid grid-cols-2 gap-4 px-4 pt-8">
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary/20 dark:bg-primary/30 p-4 text-primary dark:text-blue-300 font-bold">
+<span class="material-symbols-outlined">event_available</span>
+<span>Update Availability</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary/20 dark:bg-primary/30 p-4 text-primary dark:text-blue-300 font-bold">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span>Post Story</span>
+</button>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-10 mx-auto max-w-md border-t border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark/80 backdrop-blur-sm">
+<div class="flex justify-around py-2">
+<a class="flex flex-col items-center gap-1 w-20 p-2 rounded-lg text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-xs font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 w-20 p-2 rounded-lg text-text-secondary-light dark:text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs font-medium">Calendar</span>
+</a>
+<a class="flex flex-col items-center gap-1 w-20 p-2 rounded-lg text-text-secondary-light dark:text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 w-20 p-2 rounded-lg text-text-secondary-light dark:text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

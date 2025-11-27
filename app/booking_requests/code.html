@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Requests</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex flex-col bg-background-light dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-slate-800 dark:text-slate-200 flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Booking Requests</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-slate-800 dark:text-slate-200 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0 relative">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<div class="absolute top-1 right-1 h-2 w-2 rounded-full bg-red-500"></div>
+</button>
+</div>
+</div>
+<!-- Tabs -->
+<div class="px-4">
+<div class="flex border-b border-slate-200 dark:border-slate-700 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-slate-900 dark:text-slate-100 pb-3 pt-4 flex-1" href="#">
+<div class="flex items-center gap-2">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">New Requests</p>
+<div class="flex items-center justify-center rounded-full bg-[#f5a623] text-white text-xs font-bold h-5 w-5">2</div>
+</div>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-slate-500 dark:text-slate-400 pb-3 pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Pending</p>
+</a>
+</div>
+</div>
+</div>
+<!-- Main Content: List of Requests -->
+<div class="flex flex-col flex-1 px-4 py-4 space-y-4">
+<!-- List Item 1 -->
+<a class="block bg-white dark:bg-slate-800 rounded-xl shadow-sm hover:shadow-md transition-shadow" href="#">
+<div class="flex gap-4 p-4 justify-between">
+<div class="flex items-start gap-4">
+<img class="rounded-full h-14 w-14 object-cover" data-alt="Portrait of Jane Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiP90N_urCnC_pTZcCuvm0nHPw938cz797EuC5-lEqbwky75XlaSTjxcwy_YnVGfd81o6kVX7D8WJVriSlqX1E_95_h_YoNRfFTlOtgENnzhyGlEQ2GGs_fg6uNIpPdnkfS33avROQzsPjdb2FtF_1_r1Qx8kogdq_nBeW59XafTitskVisupjemu0L_Wbe05acTLHiygiZUoC57LtGZZB-kAoqxcQeZMiqMbuC5U6uH6HG3tNUw8U9iTdobrkJ7DfPM6c-nldQw"/>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Jane Doe</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Downtown Austin</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Deep Tissue Massage - 60 min</p>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Today, 4:30 PM</p>
+<span class="inline-block mt-2 px-2 py-0.5 text-xs font-semibold text-orange-800 bg-orange-100 dark:bg-orange-900 dark:text-orange-200 rounded-full">New</span>
+</div>
+</div>
+</a>
+<!-- List Item 2 -->
+<a class="block bg-white dark:bg-slate-800 rounded-xl shadow-sm hover:shadow-md transition-shadow" href="#">
+<div class="flex gap-4 p-4 justify-between">
+<div class="flex items-start gap-4">
+<img class="rounded-full h-14 w-14 object-cover" data-alt="Portrait of John Smith" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCimF1YAbZijiWTa-0e_XuHaFV3SmTdqvYoG9wz9l7XaM_UqQ9j0V7BMtT4tlLyWK1XBJorlyt_Ar4mBPMWo5EzGdJNV4xY_O1Xw2BP-C-2PidaJhtI8WIfC9i9euo1_6uuHLHVTLT7PkJRebgxIjhJuRrN9k6QcK4kYotNddrx3v7rKq88vj67Lbnz0ZAbUymWcUcXn6gw_7alOfKy2Al3RndfJ9YVKSr-wIEOWR4O_BuRxupgh5xjVUJ-_DpEh7j-h6c3kRI8FQ"/>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">John Smith</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">South Congress</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Swedish Massage - 90 min</p>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Tomorrow, 11:00 AM</p>
+<span class="inline-block mt-2 px-2 py-0.5 text-xs font-semibold text-orange-800 bg-orange-100 dark:bg-orange-900 dark:text-orange-200 rounded-full">New</span>
+</div>
+</div>
+</a>
+<!-- Empty State Example (commented out, can be used on the "Pending" tab) -->
+<!--
+            <div class="flex flex-col px-4 py-16">
+                <div class="flex flex-col items-center gap-6">
+                    <div class="text-primary/30 dark:text-primary/50">
+                       <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+                    </div>
+                    <div class="flex max-w-[480px] flex-col items-center gap-2">
+                        <p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] max-w-[480px] text-center">No Pending Requests</p>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal max-w-[480px] text-center">You have no pending confirmations. Good job staying on top of things!</p>
+                    </div>
+                    <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200 text-sm font-bold leading-normal tracking-[0.015em]">
+                        <span class="truncate">Refresh</span>
+                    </button>
+                </div>
+            </div>
+            -->
+</div>
+<!-- Bottom Sheet / Modal for Request Details -->
+<div class="fixed inset-x-0 bottom-0 z-20 flex flex-col bg-white dark:bg-slate-900 rounded-t-xl shadow-[0_-10px_30px_-15px_rgba(0,0,0,0.1)] p-4 transform translate-y-full transition-transform duration-300 ease-in-out" style="translate: 0% 0%;">
+<div class="mx-auto w-12 h-1.5 flex-shrink-0 rounded-full bg-slate-300 dark:bg-slate-600 mb-4"></div>
+<!-- Modal Header -->
+<div class="flex items-start justify-between pb-3">
+<div class="flex items-center gap-4">
+<img class="rounded-full h-14 w-14 object-cover" data-alt="Portrait of Jane Doe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmA-7SXmiQ1SHomM328UpMo8Gqh9gvn7C2mmr02w3AX0UX-9E9q3PdwzYcTuaxnQ0xYeqGTIOaqtTfys608ZYvLvaFm4BqpxuxOmGWipvVyPxSLdexrGEjwgfITHwCx74QEM1h2xRECrT1Is0H15Yi3oXolTCbIYHZmmqnmKawTzdBXvv9sRMJU4_4v5vMQWh3wsQGtlY_uU63zbBT18WprDzJreOZf3u3CNsPVi4YRjK6JYSaHcJlaXHGHIIPUW3eJMMPpdIonQ"/>
+<div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100">Jane Doe</h3>
+<a class="text-sm text-primary dark:text-primary/90 font-medium" href="#">View Profile</a>
+</div>
+</div>
+<button class="text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="flex-1 overflow-y-auto py-4 space-y-5 border-y border-slate-200 dark:border-slate-700">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 mt-0.5">calendar_month</span>
+<div>
+<p class="font-medium text-slate-800 dark:text-slate-200">Today, 4:30 PM</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">60 minutes</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 mt-0.5">spa</span>
+<div>
+<p class="font-medium text-slate-800 dark:text-slate-200">Deep Tissue Massage</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Service Details</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 mt-0.5">location_on</span>
+<div>
+<p class="font-medium text-slate-800 dark:text-slate-200">Downtown Austin</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">123 Main St, Austin, TX 78701</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-xl text-slate-500 dark:text-slate-400 mt-0.5">notes</span>
+<div>
+<p class="font-medium text-slate-800 dark:text-slate-200">Client Note</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 italic">"Please focus on my upper back and shoulders. I've had some tension from sitting at my desk."</p>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="pt-4 space-y-3">
+<div class="flex items-center justify-between">
+<p class="font-medium text-slate-600 dark:text-slate-300">Estimated Payout</p>
+<p class="text-lg font-bold text-slate-900 dark:text-slate-100">$85.00</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex-1 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200 text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Decline</span>
+</button>
+<button class="flex-1 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-[#27ae60] text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Accept Booking</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

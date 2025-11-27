@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile (Editable)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400,FILL@0&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .icon-sm {
+            font-size: 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-10 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-white">arrow_back_ios_new</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Profile</h2>
+<div class="flex w-10 items-center justify-end">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Done</p>
+</div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container mt-4">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-32 h-32" data-alt="User's profile picture, abstract placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqMRd-laa-NGBHA_5GraOABoNj5wzEiqEF7XBhvapJ4mgRkrElfgR9FfWhYbMHS5_zsHyjZSmVrUO4kxYuerf0DCHxKqrLpeUOmkMB47MAhMakcwDH-G0qjVQzv-GSbXO6m05XL3gZCF3iTSTZ3eqOPLuQNgFuTDEoY5l5Fhp7CWPaVh0-a0P5AeKf06VsKxWBNZQ7CdyDXSseEWUefxZXmAE2wvk-Y-bF9MEI2bClPb5q6l1a4yJFeWUIS4r5NOXsbxCSiqqPBQ");'></div>
+<button class="absolute bottom-0 right-0 flex items-center justify-center size-9 bg-primary rounded-full border-2 border-background-dark">
+<span class="material-symbols-outlined text-white icon-sm">edit</span>
+</button>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Alexandra Chen</p>
+<p class="text-white/60 text-base font-normal leading-normal text-center">Verified Provider</p>
+</div>
+</div>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-white/5 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white/10 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-white/60 text-sm font-medium leading-normal">
+<span class="truncate">Client</span>
+<input class="invisible w-0" name="profile_type" type="radio" value="Client"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-white/10 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-white/60 text-sm font-medium leading-normal">
+<span class="truncate">Provider</span>
+<input checked="" class="invisible w-0" name="profile_type" type="radio" value="Provider"/>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-6 px-4 py-4">
+<!-- Personal Information Section -->
+<div class="flex flex-col">
+<h3 class="text-white/60 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Personal Information</h3>
+<div class="bg-white/5 rounded-xl overflow-hidden">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Full Name</p>
+<input class="shrink-0 text-white text-base font-normal leading-normal bg-transparent text-right border-none focus:ring-0 p-0" type="text" value="Alexandra Chen"/>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Email</p>
+<input class="shrink-0 text-white text-base font-normal leading-normal bg-transparent text-right border-none focus:ring-0 p-0" type="email" value="alex.chen@example.com"/>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Phone Number</p>
+<input class="shrink-0 text-white text-base font-normal leading-normal bg-transparent text-right border-none focus:ring-0 p-0" type="tel" value="+1 (555) 123-4567"/>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Location</p>
+<input class="shrink-0 text-white text-base font-normal leading-normal bg-transparent text-right border-none focus:ring-0 p-0" type="text" value="San Francisco, CA"/>
+</div>
+</div>
+</div>
+<!-- Security Section -->
+<div class="flex flex-col">
+<h3 class="text-white/60 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Security</h3>
+<div class="bg-white/5 rounded-xl overflow-hidden">
+<button class="flex items-center w-full gap-4 px-4 min-h-14 justify-between border-b border-white/10 text-left">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Change Password</p>
+<span class="material-symbols-outlined text-white/40">arrow_forward_ios</span>
+</button>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Two-Factor Authentication</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" id="switch-2fa" type="checkbox"/>
+<div class="peer h-6 w-11 rounded-full bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Preferences Section -->
+<div class="flex flex-col">
+<h3 class="text-white/60 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Notifications</h3>
+<div class="bg-white/5 rounded-xl overflow-hidden">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Push Notifications</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" id="switch-push" type="checkbox"/>
+<div class="peer h-6 w-11 rounded-full bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Email Notifications</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" id="switch-email" type="checkbox"/>
+<div class="peer h-6 w-11 rounded-full bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between">
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">SMS Alerts</p>
+<div class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" id="switch-sms" type="checkbox"/>
+<div class="peer h-6 w-11 rounded-full bg-white/20 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Linked Accounts Section -->
+<div class="flex flex-col">
+<h3 class="text-white/60 text-sm font-semibold uppercase tracking-wider px-4 pb-2">Linked Accounts</h3>
+<div class="bg-white/5 rounded-xl overflow-hidden">
+<div class="flex items-center gap-4 px-4 min-h-14 justify-between border-b border-white/10">
+<div class="flex items-center gap-4">
+<img class="w-6 h-6" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNfnLO0PXzFvb5SCWUdx9AQcg4LujHIxHuu-z6oq33XT_bZnuJhEeu1bGdpQ1Ib0bwOBLwChjrblwbjv5GVqhTV7w8rnARQFoGwloIhyO8I5Qn-FSC713Ie5RW8uLNq8GObzKS3f1LNdBbmoNiUZVGCpWiWm8GcenvwthYBO6r3T_XSwH3RnhQaH41Nq3Hr9MA5tAdzuDNvryAQtBZcCRrwDSsXj-XgUsJ5NdbLTn8wIZduKaqCnbO9G8nKJ_o0wfznODS83ZXrg"/>
+<p class="text-white text-base font-normal leading-normal flex-1 truncate">Google</p>
+</div>
+<button class="text-red-500 text-sm font-medium">Unlink</button>
+</div>
+<button class="flex w-full items-center gap-4 px-4 min-h-14 justify-center text-primary">
+<span class="material-symbols-outlined icon-sm">add</span>
+<p class="text-base font-medium">Link New Account</p>
+</button>
+</div>
+</div>
+</div>
+<!-- Save Changes Button -->
+<div class="px-4 py-6 mt-4 sticky bottom-0 bg-background-light dark:bg-background-dark">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Save Changes</span>
+</button>
+</div>
+</div>
+</body></html>
