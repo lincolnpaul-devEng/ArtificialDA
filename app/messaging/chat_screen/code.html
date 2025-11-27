@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Chat UI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "background-light": "#F0F2F5",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative mx-auto flex h-screen w-full max-w-lg flex-col bg-background-light dark:bg-background-dark group/design-root overflow-hidden">
+<!-- Top App Bar -->
+<header class="flex shrink-0 items-center justify-between border-b border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark px-4 py-3">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center p-1 text-gray-700 dark:text-gray-300">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOZZBFd0Q93yvrxAUO-IEdbr8BT9j0DwaGS3iYuG9wPpn7wEL0ZXd-oGx77ByxKIeHQJFVOFpPC1JmQonhG_kBmxX0UWcTNOGO_YTYuJ3PhNMbpv0_0hFvDWU-Gxzq994LJPtXO_CWS4LJUmhw3o89peBDVvaXdW-CBRC6menG8yevk0RXesk7ESoLAVO6VZMjx-0mN1Zjy_CjmKG_CJL9dN1xLYKQ2pdJuiJkiW8pzW-GtuI_sM3DTiocUuSw4YaKIC355PIyvA");'></div>
+<div class="flex flex-col">
+<h2 class="text-[#333333] dark:text-gray-100 text-base font-semibold leading-tight">John Doe</h2>
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-[#34C759]"></div>
+<p class="text-xs font-normal text-gray-500 dark:text-gray-400">Online</p>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center rounded-full p-2 text-gray-700 dark:text-gray-300">
+<span class="material-symbols-outlined text-2xl">call</span>
+</button>
+<button class="flex items-center justify-center rounded-full p-2 text-gray-700 dark:text-gray-300">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Chat Window -->
+<main class="flex-1 overflow-y-auto p-4 space-y-4">
+<!-- Meta Text -->
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal py-2 text-center">Service booked on May 25</p>
+<!-- Provider's Message -->
+<div class="flex items-end gap-2.5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Profile picture of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDm3JlLddqVP9RASFCBWRBda6l--Kcz7e7-rttxVESL6LSKqB8iYQDMIBZ037dZO-SZa4W-j-WgyAoMHI-rCRkTPW8tUamrG4YHqFewIK_vFQmBSUIyU7uwIybN26pusOv4kW9EHe2LHhG7D2RuisqZQC-hs26bczQL5Xn_nFQmkM48T8GVeuvX8IczHYUIIdtD7y_4AQ0dWdlBAIfnPyFh5CinLTtNmhp3cH-s4bw85hxA-lYqu8sZ31-CUbiVFH5PQLfG35tGyA");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-sm font-normal text-gray-500 dark:text-gray-400 max-w-[360px]">John Doe • 10:30 AM</p>
+<div class="flex flex-col gap-2 items-start">
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-bl-none px-4 py-2.5 bg-white dark:bg-gray-700 text-[#333333] dark:text-gray-100">Hi, I've received your request. Can you please share a photo of the issue so I can better assess it?</p>
+</div>
+</div>
+</div>
+<!-- Client's Message -->
+<div class="flex items-end gap-2.5 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-sm font-normal text-gray-500 dark:text-gray-400 max-w-[360px] text-right">You • 10:31 AM</p>
+<div class="flex flex-col gap-2 items-end">
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-br-none px-4 py-2.5 bg-primary text-white">Sure, here's a picture of the leaking pipe under the sink.</p>
+<div class="bg-center bg-no-repeat aspect-video bg-cover rounded-lg w-full max-w-[280px]" data-alt="Photo of a leaking pipe under a sink" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPn-L7kzhBHrD7cQUHxV_TZpNIKHPxSO-3zxXtPAR5FF5nHyBgkJ1HXdjJQASoILvnLGhEvd_ZxhvhOX9MKj4DsMybHsZJ9rrF-yTEjrbpf45Cp7xFWeZh7Tlmnze6oPfL1XD44qKY3d0eFSNncV-R-F4ctnm7Miqta_6djKF5PIAQwiQwFdU15gnMjuTMM5wB4qQ-31GJvb841hsTqAdZch_YWLLvqP-5ED5ijXXw1yvvQ60Q2QROZjzHE4XnUS2tKsmBIPsVnw");'></div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Client's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpmQYPoUSFNjj3g6j0EBFzE3VSfD1-_M1sJrRAH2eCQNp6oC9Ud5JHYl6Dzf-5aWtv1NK2so8cxA2hvx0XS3UvjiGIJz1COwyOVpsk0g9glMt8dAGKY27eBiDQEk23_JEtiqwMoptciAY5FXjjJHMLT2BzZmgXJZ9U_Rx2UQDPxNAIK5DyayunUFm_QZhXy1ClbeM_APRpUymXuXq7BuO7yOf7avf1RLOwcEgiRNzIPZqnRmBfBmNyXtaY_8wyO_tCwY0xDe9JGg");'></div>
+</div>
+<!-- Provider's Message -->
+<div class="flex items-end gap-2.5">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Profile picture of John Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC95rS5mh6n2vffiLH29teAAlRYORn6VfLEFiDFHdDe5nNhUfBJbY6Kk1MDiKNj7T32NCXSiC1u672ojsEhlHtq2-C5lonNDbv_d9lYdeVoU2_P_Xt_8Mz3PJhXEkUcktPKwQ-u3ZBZ-U_C0mqOdOW5Z5FRNukyjpLWLNxe1uotcJ4QiuUrG-PloTUqIFQielMTfS0_jVLLHH6yrsXJcWIyyIbUWBuhpiHjDevhJ41aB8ykgGeiZP-LxlcqruB9I89gATItDFQGWg");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-sm font-normal text-gray-500 dark:text-gray-400 max-w-[360px]">John Doe • 10:32 AM</p>
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-bl-none px-4 py-2.5 bg-white dark:bg-gray-700 text-[#333333] dark:text-gray-100">Thanks. I can be there at 3 PM today. Does that work for you?</p>
+</div>
+</div>
+<!-- Client's Message with file -->
+<div class="flex items-end gap-2.5 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-sm font-normal text-gray-500 dark:text-gray-400 max-w-[360px] text-right">You • 10:33 AM</p>
+<div class="flex flex-col gap-2 items-end">
+<p class="text-base font-normal leading-normal flex max-w-xs rounded-xl rounded-br-none px-4 py-2.5 bg-primary text-white">Yes, that works perfectly. Here is the invoice for the parts I bought.</p>
+<div class="flex items-center gap-3 rounded-lg border border-primary/30 p-3 w-full max-w-xs bg-primary/10 dark:bg-primary/20">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/20 dark:bg-primary/30">
+<span class="material-symbols-outlined text-primary dark:text-blue-200 text-2xl">description</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-medium text-gray-800 dark:text-gray-100">Invoice_May26.pdf</p>
+<p class="text-xs text-gray-600 dark:text-gray-300">128 KB</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Client's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgidR_EOn6uSaTAEWc4m8TBUXJPkXNXBNrjoMbMnJAYTby_3f1omcXnGWdKFrzy1unZuiTcwJI03OWXguHHxNCaOhdNbrt3Nr3lHZSwojkUy3DHvr4UCMsXL2xhNoLqebrw4GwtJDmPW5yehmOnCy-gXfm2fcS04WsizVyd1-N-W8AxLcmWYDZ5fa2vSBXa3OLcm11akokc9JdhqBef2doGVSEHCfMJBi0tGz--F60dJ450NOngUl4ET6ecGKiCGln01ana4eSxQ");'></div>
+</div>
+</main>
+<!-- Input Composer Area -->
+<footer class="shrink-0 bg-white dark:bg-background-dark border-t border-gray-200 dark:border-gray-700 p-2 pb-3">
+<!-- Quick Reply Bar -->
+<div class="mb-2 w-full overflow-x-auto">
+<div class="flex items-center gap-2 px-2 pb-1">
+<button class="shrink-0 rounded-full border border-primary/50 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary dark:border-primary/70 dark:bg-primary/20 dark:text-blue-200">Yes, that works</button>
+<button class="shrink-0 rounded-full border border-primary/50 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary dark:border-primary/70 dark:bg-primary/20 dark:text-blue-200">On my way</button>
+<button class="shrink-0 rounded-full border border-primary/50 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary dark:border-primary/70 dark:bg-primary/20 dark:text-blue-200">Can we reschedule?</button>
+<button class="shrink-0 rounded-full border border-primary/50 bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary dark:border-primary/70 dark:bg-primary/20 dark:text-blue-200">Sounds good!</button>
+</div>
+</div>
+<!-- Text Input -->
+<div class="flex items-center gap-2 px-2">
+<button class="flex items-center justify-center p-2 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-2xl">add_circle</span>
+</button>
+<div class="flex flex-1 items-center rounded-full bg-background-light dark:bg-gray-700">
+<input class="w-full border-none bg-transparent px-4 py-2.5 text-base text-[#333333] dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:ring-0" placeholder="Type a message..." type="text"/>
+<button class="p-2 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-2xl">sentiment_satisfied</span>
+</button>
+</div>
+<button class="flex size-10 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</footer>
+</div>
+</body></html>

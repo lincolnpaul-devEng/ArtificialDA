@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Earnings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4A90E2",
+                        "background-light": "#F4F6F8",
+                        "background-dark": "#101922",
+                        "text-light": "#2C3E50",
+                        "text-dark": "#F4F6F8",
+                        "text-secondary-light": "#AAB2BD",
+                        "text-secondary-dark": "#AAB2BD",
+                        "border-light": "#E0E6ED",
+                        "border-dark": "#2C3E50",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1A2633",
+                        "success": "#28A745",
+                        "warning": "#FFC107",
+                        "danger": "#DC3545",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10 border-b border-border-light dark:border-border-dark">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">arrow_back</span>
+</div>
+<h1 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Earnings</h1>
+<div class="flex size-10 shrink-0 items-center justify-center"></div>
+</header>
+<main class="flex-1">
+<!-- Stats -->
+<section class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-card-light dark:bg-card-dark shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Current Balance</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-3xl font-bold leading-tight">$1,250.75</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-card-light dark:bg-card-dark shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Lifetime Earnings</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-3xl font-bold leading-tight">$15,830.00</p>
+</div>
+</section>
+<div class="px-4 pb-4">
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 text-base font-bold text-white transition-colors hover:bg-primary/90">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+                    Withdraw Funds
+                </button>
+</div>
+<!-- Tabs -->
+<nav class="pb-3 border-b border-border-light dark:border-border-dark">
+<div class="flex px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-text-light dark:text-text-dark pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">History</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Payouts</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Tax Info</p>
+</a>
+</div>
+</nav>
+<!-- Chart -->
+<section class="flex flex-wrap gap-4 px-4 py-6">
+<div class="flex w-full flex-col gap-3">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Earnings This Week</p>
+<p class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight truncate">$450.00</p>
+</div>
+<div class="flex items-center gap-1 text-success text-base font-medium leading-normal">
+<span class="material-symbols-outlined text-lg">arrow_upward</span>
+<span>5.2%</span>
+</div>
+</div>
+<div class="grid min-h-[160px] grid-flow-col gap-4 grid-rows-[1fr_auto] items-end justify-items-center">
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 90%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Mon</p>
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 40%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Tue</p>
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 20%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Wed</p>
+<div class="bg-primary rounded-t-full w-full" style="height: 100%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Thu</p>
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 20%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Fri</p>
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 60%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Sat</p>
+<div class="bg-primary/20 rounded-t-full w-full" style="height: 20%;"></div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">Sun</p>
+</div>
+</div>
+</section>
+<!-- Payment History -->
+<section class="px-4 pb-6">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] pb-3">Payment History</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary">cleaning_services</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-light dark:text-text-dark">Home Cleaning for J. Doe</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Oct 26, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-success">+$120.00</p>
+<p class="text-xs text-text-secondary-light dark:text-text-secondary-dark">Cleared</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary">handyman</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-light dark:text-text-dark">Shelf Installation</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Oct 24, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-success">+$75.50</p>
+<p class="text-xs text-text-secondary-light dark:text-text-secondary-dark">Cleared</p>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary">plumbing</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-light dark:text-text-dark">Leaky Faucet Repair</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Oct 23, 2023</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-warning">+$95.00</p>
+<p class="text-xs text-warning">Pending</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>

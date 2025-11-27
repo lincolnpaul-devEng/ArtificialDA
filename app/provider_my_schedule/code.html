@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Calendar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "booked": "#9013FE",
+              "blocked": "#a0aec0"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-slate-800 dark:text-slate-200">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Calendar</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 text-slate-800 dark:text-slate-200 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Segmented Buttons for View Selection -->
+<div class="flex px-4 py-3 bg-background-light dark:bg-background-dark">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-slate-900 has-[:checked]:dark:text-slate-50 text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">
+<span class="truncate">Month</span>
+<input checked="" class="invisible w-0" name="calendar-view" type="radio" value="Month"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-slate-900 has-[:checked]:dark:text-slate-50 text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">
+<span class="truncate">Week</span>
+<input class="invisible w-0" name="calendar-view" type="radio" value="Week"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-slate-900 has-[:checked]:dark:text-slate-50 text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">
+<span class="truncate">Day</span>
+<input class="invisible w-0" name="calendar-view" type="radio" value="Day"/>
+</label>
+</div>
+</div>
+<!-- Calendar Picker -->
+<div class="flex flex-wrap items-center justify-center gap-6 px-4">
+<div class="flex min-w-72 max-w-[336px] flex-1 flex-col gap-0.5">
+<div class="flex items-center p-1 justify-between">
+<button class="text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined flex size-10 items-center justify-center">chevron_left</span>
+</button>
+<p class="text-slate-900 dark:text-slate-50 text-base font-bold leading-tight flex-1 text-center">October 2024</p>
+<button class="text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined flex size-10 items-center justify-center">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7">
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">S</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">M</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">T</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">W</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">T</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">F</p>
+<p class="text-slate-500 dark:text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">S</p>
+<button class="h-12 w-full text-slate-400 dark:text-slate-600 col-start-4 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">1</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal relative"><div class="flex size-full items-center justify-center rounded-full">2</div><div class="absolute bottom-2 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-booked"></div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">3</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">4</div></button>
+<button class="h-12 w-full text-white text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full bg-primary">5</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">6</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">7</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">8</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal relative"><div class="flex size-full items-center justify-center rounded-full">9</div><div class="absolute bottom-2 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-booked"></div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">10</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal relative"><div class="flex size-full items-center justify-center rounded-full">11</div><div class="absolute bottom-2 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-blocked"></div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">12</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">13</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">14</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">15</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">16</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">17</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">18</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">19</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">20</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">21</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">22</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">23</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">24</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">25</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">26</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">27</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">28</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">29</div></button>
+<button class="h-12 w-full text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-full">30</div></button>
+</div>
+</div>
+</div>
+<!-- Divider and Legend -->
+<div class="px-4 pt-4 pb-2">
+<div class="w-full border-t border-slate-200 dark:border-slate-800"></div>
+<div class="flex items-center justify-center gap-4 text-xs text-slate-500 dark:text-slate-400 pt-3">
+<div class="flex items-center gap-2"><div class="h-2 w-2 rounded-full bg-booked"></div><span>Booked</span></div>
+<div class="flex items-center gap-2"><div class="h-2 w-2 rounded-full bg-blocked"></div><span>Blocked</span></div>
+</div>
+</div>
+<!-- Section Header for Daily Schedule -->
+<h3 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Today's Schedule - October 5</h3>
+<!-- Time Slot List -->
+<div class="flex flex-col gap-1 px-4 pb-24">
+<!-- Available Slot -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between rounded-lg border border-dashed border-slate-300 dark:border-slate-700">
+<div class="flex items-center gap-4">
+<div class="flex flex-col justify-center">
+<p class="text-slate-800 dark:text-slate-200 text-base font-medium leading-normal line-clamp-1">08:00 AM</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Available</p>
+</div>
+</div>
+</div>
+<!-- Booked Slot -->
+<div class="flex items-center gap-4 bg-primary/10 dark:bg-primary/20 px-4 min-h-[72px] py-2 justify-between rounded-lg border-l-4 border-booked">
+<div class="flex items-center gap-4 flex-grow">
+<div class="text-booked flex items-center justify-center rounded-lg bg-booked/20 shrink-0 size-12">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-800 dark:text-slate-200 text-base font-medium leading-normal line-clamp-1">09:00 AM - 10:00 AM</p>
+<p class="text-booked dark:text-booked text-sm font-medium leading-normal line-clamp-2">Booked: Haircut with Alex Johnson</p>
+</div>
+</div>
+</div>
+<!-- Blocked Slot -->
+<div class="flex items-center gap-4 bg-slate-200 dark:bg-slate-800 px-4 min-h-[72px] py-2 justify-between rounded-lg border-l-4 border-blocked">
+<div class="flex items-center gap-4 flex-grow">
+<div class="text-blocked flex items-center justify-center rounded-lg bg-blocked/20 shrink-0 size-12">
+<span class="material-symbols-outlined">block</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-800 dark:text-slate-200 text-base font-medium leading-normal line-clamp-1">10:00 AM - 11:00 AM</p>
+<p class="text-blocked dark:text-blocked text-sm font-medium leading-normal line-clamp-2">Blocked: Personal Appointment</p>
+</div>
+</div>
+</div>
+<!-- Available Slot -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between rounded-lg border border-dashed border-slate-300 dark:border-slate-700">
+<div class="flex items-center gap-4">
+<div class="flex flex-col justify-center">
+<p class="text-slate-800 dark:text-slate-200 text-base font-medium leading-normal line-clamp-1">11:00 AM</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Available</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Buttons -->
+<div class="fixed bottom-4 right-4 z-20 flex flex-col items-end gap-3">
+<button class="flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-primary text-white shadow-lg font-bold text-sm">
+<span class="material-symbols-outlined !text-xl">event_repeat</span>
+                Set Availability
+            </button>
+<button class="flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-slate-700 dark:bg-slate-200 text-white dark:text-slate-900 shadow-lg font-bold text-sm">
+<span class="material-symbols-outlined !text-xl">block</span>
+                Block Time
+            </button>
+</div>
+</div>
+</body></html>

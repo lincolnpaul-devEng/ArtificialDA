@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Account</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        input[type="radio"]:checked + div {
+            border-color: #137fec; /* theme.colors.primary */
+            background-color: rgba(19, 127, 236, 0.1); /* primary/10 */
+        }
+        input[type="radio"]:checked + div .material-symbols-outlined {
+            color: #137fec; /* theme.colors.primary */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex h-screen w-full flex-col group/design-root">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-800 dark:text-slate-200 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Create Account</h2>
+<div class="w-12"></div>
+</div>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<!-- Headline & Body Text -->
+<div class="px-4">
+<h1 class="text-slate-900 dark:text-slate-50 tracking-tight text-[32px] font-bold leading-tight text-left pb-3 pt-6">What brings you here?</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pb-3 pt-1">Select how you'd like to get started. You can always change this later.</p>
+</div>
+<!-- Main Content: Selection Cards -->
+<main class="flex-1 px-4 py-6">
+<fieldset class="space-y-4">
+<legend class="sr-only">Choose your profile type</legend>
+<!-- Card 1: I need a service -->
+<div>
+<input checked="" class="sr-only" id="client" name="profile_type" type="radio" value="client"/>
+<label class="cursor-pointer" for="client">
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4 transition-all duration-200">
+<div class="text-slate-600 dark:text-slate-400 flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined">search</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-50 text-base font-medium leading-normal line-clamp-1">I need a service</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Find and hire skilled professionals.</p>
+</div>
+</div>
+</label>
+</div>
+<!-- Card 2: I offer a service -->
+<div>
+<input class="sr-only" id="provider" name="profile_type" type="radio" value="provider"/>
+<label class="cursor-pointer" for="provider">
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4 transition-all duration-200">
+<div class="text-slate-600 dark:text-slate-400 flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined">business_center</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-50 text-base font-medium leading-normal line-clamp-1">I offer a service</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Offer your skills and connect with clients.</p>
+</div>
+</div>
+</label>
+</div>
+<!-- Card 3: I do both -->
+<div>
+<input class="sr-only" id="hybrid" name="profile_type" type="radio" value="hybrid"/>
+<label class="cursor-pointer" for="hybrid">
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-4 transition-all duration-200">
+<div class="text-slate-600 dark:text-slate-400 flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined">sync_alt</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-50 text-base font-medium leading-normal line-clamp-1">I do both</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Switch between hiring and offering services.</p>
+</div>
+</div>
+</label>
+</div>
+</fieldset>
+</main>
+<!-- Footer with CTA Button -->
+<footer class="p-4 bg-background-light dark:bg-background-dark">
+<button class="flex w-full items-center justify-center rounded-xl bg-primary px-6 py-4 text-center text-base font-bold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Continue</button>
+</footer>
+</div>
+</body></html>

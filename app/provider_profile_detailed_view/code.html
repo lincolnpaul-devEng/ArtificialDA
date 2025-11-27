@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#007AFF",
+              "background-light": "#F9F9F9",
+              "background-dark": "#101922",
+              "secondary-action": "#EFEFF4",
+              "secondary-action-dark": "#1C2733",
+              "text-light": "#222222",
+              "text-dark": "#E5E5EA",
+              "subtle-text-light": "#636366",
+              "subtle-text-dark": "#8E8E93",
+              "border-light": "#E5E5EA",
+              "border-dark": "#38383A",
+              "accent-gold": "#FFC700",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: { DEFAULT: "0.5rem", lg: "0.75rem", xl: "1rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden text-text-light dark:text-text-dark">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-20 flex items-center justify-between border-b border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 p-4 pb-3 backdrop-blur-sm">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+</div>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em]">Profile</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex h-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-text-light dark:text-text-dark min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">ios_share</span>
+</button>
+</div>
+</div>
+<main class="flex-grow pb-28">
+<!-- ProfileHeader -->
+<div class="flex p-4 @container pt-6">
+<div class="flex w-full flex-col items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-32 h-32" data-alt="Professional headshot of a smiling man" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtiYvanPWw5q7wtvlRZUxpvqWhDAcHpJr_54JnmgvloWZoulZiagxdQ4wN_NGIvMdlpUbCFr4lH462sRCaItagOMerlTjcNMgjq54WYdmBxp_a-4SyBM2_eOYLfXWL4mbh5MUQsjWuSksxKbKLbprRC6zzu2q5ygBT5vDUO2h0CGXVwlZapen-klYXDdUfC88cbddBJVX1Ndgi-y3uybWur2xjFaAopy-YBsE1zamBiQTofMRMilE2zZX3D3C4fGSVtJ9f9WDN8w')"></div>
+<div class="absolute bottom-1 right-1 flex h-8 w-8 items-center justify-center rounded-full border-2 border-background-light dark:border-background-dark bg-primary text-white">
+<span class="material-symbols-outlined text-base">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[22px] font-bold leading-tight tracking-[-0.015em]">Alexandre Pires</p>
+<p class="text-base font-normal leading-normal text-subtle-text-light dark:text-subtle-text-dark">Master Electrician</p>
+<p class="text-base font-normal leading-normal text-subtle-text-light dark:text-subtle-text-dark">San Francisco, CA</p>
+</div>
+</div>
+</div>
+<!-- Summary & Ratings Card -->
+<div class="flex flex-col gap-4 px-4">
+<div class="flex flex-wrap gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-secondary-action-dark p-4">
+<div class="flex flex-1 basis-[fit-content] flex-col items-center justify-center gap-1 text-center">
+<div class="flex items-center gap-1">
+<p class="text-2xl font-bold leading-tight tracking-tight">4.9</p>
+<span class="material-symbols-outlined text-accent-gold text-2xl">star</span>
+</div>
+<p class="text-sm font-normal leading-normal text-subtle-text-light dark:text-subtle-text-dark">(152 reviews)</p>
+</div>
+<div class="h-10 w-px self-center bg-border-light dark:bg-border-dark"></div>
+<div class="flex flex-1 basis-[fit-content] flex-col items-center justify-center gap-1 text-center">
+<p class="text-2xl font-bold leading-tight tracking-tight">300+</p>
+<p class="text-sm font-normal leading-normal text-subtle-text-light dark:text-subtle-text-dark">Jobs Done</p>
+</div>
+<div class="h-10 w-px self-center bg-border-light dark:bg-border-dark"></div>
+<div class="flex flex-1 basis-[fit-content] flex-col items-center justify-center gap-1 text-center">
+<p class="text-2xl font-bold leading-tight tracking-tight">5 yrs</p>
+<p class="text-sm font-normal leading-normal text-subtle-text-light dark:text-subtle-text-dark">Experience</p>
+</div>
+</div>
+<p class="text-base font-normal leading-normal">Highly skilled and certified Master Electrician with over 5 years of experience in residential and commercial projects. Committed to safety, quality, and customer satisfaction.</p>
+</div>
+<!-- Tabs -->
+<div class="sticky top-[73px] z-10 bg-background-light/80 dark:bg-background-dark/80 pt-4 backdrop-blur-sm">
+<div class="flex border-b border-border-light dark:border-border-dark px-4">
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-primary pb-[13px] pt-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-primary">Portfolio</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-subtle-text-light dark:text-subtle-text-dark">Services</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-subtle-text-light dark:text-subtle-text-dark">Reviews</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-2" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-subtle-text-light dark:text-subtle-text-dark">Availability</p>
+</a>
+</div>
+</div>
+<!-- Portfolio/Skill Stories Gallery -->
+<div class="p-4">
+<div class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+<div class="relative aspect-square w-full overflow-hidden rounded-lg">
+<div class="h-full w-full bg-cover bg-center" data-alt="Modern kitchen with new lighting fixtures installed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_igEnXlrufsS1ScSrmHdQO9GpaW1SxHYdj-xwu2s-Vy7kYE_Ax_hc67vdyC2keelnKKZQEHG_F7MYs-3h4JmnUIx1JAmUoYSKqINyPahoMdKsLTdgOHfc71IZuJpUV_RP9Z8Q0dJArEBS2H5KgUHl_1aM8ZV0HQCNbCM5b1m6HeEp1gCEva3C9qI2jmHEP6Sx1TT-c47YQCG0vTv2kmYLBwkTG-2W86wJfKBcIQMpYTZL2pSyjAj1CqCdGkqpZ4H78ziJyWodPw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">Kitchen Lighting Upgrade</p>
+</div>
+<div class="relative aspect-square w-full overflow-hidden rounded-lg">
+<div class="h-full w-full bg-cover bg-center" data-alt="Commercial electrical panel installation in progress" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB7NvKs5Od89tkZe4FIxbfOKw8eGl2pAkOFistPVYEkZFHyspN2hne9c-6H5zfuq34jKmhjbjM_ZYo-szipS8ON-nXZWDz7EnuQNN9wasx7mK_pZRFNUjq74wb4qzfc3_ZZtl0iec-M3npJZD129z5NFz09JPA-Qcn2ztLXK1sGiZMA9osMwUVxZEmSy0etoIrFdi4mlz87ZWOuGiV3B2BlBSwzR2G7lvLMyV9CZerft7xKYY_LaYE7OZfmbcAwTUi2gfgcoLjgzQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">Commercial Panel</p>
+</div>
+<div class="relative aspect-square w-full overflow-hidden rounded-lg">
+<div class="h-full w-full bg-cover bg-center" data-alt="Electric vehicle charging station installed in a garage" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXdHuoWH5zQVnk0WHDQC9p7ockMdRv4rq2_MC-KxgPAx7LWLG7Uf_Fx1HmDx0GFK7JtMXWY_HAPnColenNdvRpFi7L0GdkyFG6qfUrC2QAEE6TEi4nE-VhRWRotZV9-NCvBKl9vtuE9A9x7m74Mt9bBUf09VT8x_lwmVO8c_SvL1AcO3Wpbfe91dvhp4KBy9DQsE4APZbwipFp9WU_wvJU9GWaZ8wabv2lXBaO03TnRgOf1UzeNLr8KBA4kTTuJOrXKduW6t8bzA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">EV Charger Install</p>
+</div>
+<div class="relative aspect-square w-full overflow-hidden rounded-lg">
+<div class="h-full w-full bg-cover bg-center" data-alt="Outdoor landscape lighting illuminating a garden path" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcx3lw3vSrdHPEdrigbdAGpisS5KdoJDxeY5mlxksk0ZPDiOgQ5acXAiTpONPeLQPWayn9yhkjLEluT2ZjRiHygyOPKf9CioELOTlwV8joK73HXnKc6q0wTGaWyNGs_kCnyLzyK8W58kbsz0YpUK4q4L_EbvMOub8vspZ6KUoJuupR4z3oAVcsvahZJpW-tPz0cLa4UO7ugAEWKmm5hV_4kDX1IBk0CnoiiKJe1TvXeZnoPBTKtU0Vfx2oJlelyprVOMh0jBn0eQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">Outdoor Lighting</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky Action Footer -->
+<footer class="fixed bottom-0 left-0 right-0 z-20 border-t border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<div class="flex w-full max-w-[480px] gap-3 mx-auto">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-secondary-action dark:bg-secondary-action-dark text-text-light dark:text-text-dark text-base font-bold leading-normal tracking-[0.015em] flex-1">
+<span class="truncate">Message</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] flex-1">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+</footer>
+</div>
+</body></html>

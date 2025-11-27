@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Skill Stories Creator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"]
+            },
+            borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Main Content Area -->
+<div class="relative flex-1 flex flex-col justify-between bg-zinc-900">
+<!-- Top App Bar -->
+<div class="absolute top-0 left-0 right-0 z-20 bg-gradient-to-b from-black/50 to-transparent p-4 pb-8">
+<div class="flex items-center justify-between">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full bg-black/40 text-white">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Create Story</h2>
+<a class="rounded-lg bg-primary px-4 py-2 text-white text-base font-bold leading-normal tracking-[0.015em] shrink-0" href="#">Next</a>
+</div>
+</div>
+<!-- Media Player / Video Preview -->
+<div class="absolute inset-0 flex items-center justify-center bg-zinc-700 bg-cover bg-center" data-alt="A blurred video of a person performing a skilled task, ready for editing." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbzvb0ataGoFcxZOVC8EZnESliJtjk6uEAn_KgkOfYchfHtflhgUnN6wFuRY7sfi-RI-W8wqjOUqFq20nADciTykR12ciKXV0OxKpX1TfMSrqaE7rKJTY44lT4bT7edbont4tctTdmkhREbaFneKMpn8jRlLGRDlXJS9o-1bRHV9ckj7HNpEMU6-PW5aqUc1W3jERhr4f4httslEXxviCCaM4in3tYvnK0_LWL_4-ImebFAsMDu7HyEhzoQTIGNtyy_Atm4m6L8Q");'>
+<!-- This would be where the video plays. The button is for pre-recorded content. -->
+<button class="flex shrink-0 items-center justify-center rounded-full size-16 bg-black/50 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<!-- Editing Actions Bar (Right Side) -->
+<div class="absolute top-1/2 right-4 z-20 -translate-y-1/2">
+<div class="flex flex-col items-center gap-4">
+<div class="flex flex-col items-center gap-2 text-center">
+<button class="rounded-full bg-black/40 p-3 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">title</span>
+</button>
+<p class="text-white text-xs font-medium leading-normal">Caption</p>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<button class="rounded-full bg-black/40 p-3 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">sell</span>
+</button>
+<p class="text-white text-xs font-medium leading-normal">Tag Service</p>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<button class="rounded-full bg-black/40 p-3 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">cut</span>
+</button>
+<p class="text-white text-xs font-medium leading-normal">Trim</p>
+</div>
+</div>
+</div>
+<!-- Bottom Camera Controls -->
+<div class="relative z-10 mt-auto bg-gradient-to-t from-black/60 to-transparent pt-8">
+<div class="flex items-center justify-center gap-6 p-4">
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">photo_library</span>
+</button>
+<button class="flex shrink-0 items-center justify-center rounded-full size-20 border-4 border-white bg-white/30 text-white backdrop-blur-sm">
+<div class="size-16 rounded-full bg-primary"></div>
+</button>
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">flip_camera_ios</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

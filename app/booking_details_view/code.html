@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A90E2",
+            "accent": "#50E3C2",
+            "background-light": "#F9F9F9",
+            "background-dark": "#101922",
+            "card-light": "#FFFFFF",
+            "card-dark": "#192734",
+            "text-primary-light": "#333333",
+            "text-primary-dark": "#E0E0E0",
+            "text-secondary-light": "#888888",
+            "text-secondary-dark": "#A0AEC0",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-lg flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold text-text-primary-light dark:text-text-primary-dark">Booking Details</h1>
+<div class="size-10 shrink-0"></div>
+</div>
+<div class="flex flex-col gap-6 p-4">
+<!-- Main Service Card -->
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-card-light p-5 shadow-sm dark:bg-card-dark">
+<div class="w-full rounded-lg bg-cover bg-center bg-no-repeat aspect-video" data-alt="A clean and modern living room after a deep cleaning service" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDW67aSna6_NFCYw2fiKBb4OMzbbT8oamCoSo3kfJs1G7c20KQODZmPp0n0RDxSRFUyAnsj-Lg3_MsmUijXrBRFsChEKNToLY4ROr9-8sMUnuNB7HZZmg3hlihtsxsUYL3IhKyj275ob8s9Lm6Ucwdf0RgpESaV6rrVIB9LkN23-KEXpdgBjw8j-gWjuT18IilqUOK845a9Q2_hYmDaVpQeAM7yi3qNJjsdAkQlV8mwygi_JU-hnLPRSD-FqObt6dRftkC4vZb_xg");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 pt-4">
+<div class="flex items-start justify-between gap-3">
+<p class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark">Full House Deep Cleaning</p>
+<div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 px-3">
+<p class="text-sm font-medium text-primary">In Progress</p>
+</div>
+</div>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">Thu, Oct 26, 9:00 AM</p>
+<p class="text-lg font-semibold text-text-primary-light dark:text-text-primary-dark">$250.00</p>
+</div>
+</div>
+<!-- Provider Information Card -->
+<div class="flex flex-col gap-4 rounded-xl bg-card-light p-5 shadow-sm dark:bg-card-dark">
+<h2 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark">Your Provider</h2>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="h-14 w-14 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" data-alt="Profile picture of Jane Doe, a professional cleaner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCo6J5jdnWL8reLtzqJdftUc1EXhnMQ0vV4K1xVH6vGJFyLrVTIw_ILFShMODNRVW3eEnSf_XX6PbJUH3PKKz_Y805JIK6r39k1hqIOTC2aJ5SAYdCv5AHlx_STxmuBY8fz0TmiBKIAB5wWp62h0tQHn6sjlWSVDBaPRPVv4G-8XcD2gASOzuMZBbbPMjK7aFZbmoZ4dUK_d0MwslvqgERmKNKJgJ8wwUYUJYHAJvu3z3A-gc5Nod0JWhHAKm8Ro6EORZs6vTE27Q");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-semibold text-text-primary-light dark:text-text-primary-dark">Jane Doe</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-sm font-normal text-text-secondary-light dark:text-text-secondary-dark">4.9 stars</p>
+</div>
+</div>
+</div>
+<div class="flex shrink-0 gap-3">
+<button class="flex size-11 items-center justify-center rounded-full border border-gray-200 bg-card-light text-primary dark:border-gray-700 dark:bg-card-dark">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+<button class="flex size-11 items-center justify-center rounded-full border border-gray-200 bg-card-light text-primary dark:border-gray-700 dark:bg-card-dark">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Progress Timeline -->
+<div class="flex flex-col gap-4 rounded-xl bg-card-light p-5 shadow-sm dark:bg-card-dark">
+<h2 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark">Job Progress</h2>
+<div class="relative flex flex-col gap-6 pl-6">
+<!-- Timeline Item 1 -->
+<div class="flex gap-4">
+<div class="absolute left-0 top-0 flex h-full flex-col items-center">
+<div class="z-10 flex size-5 shrink-0 items-center justify-center rounded-full bg-primary">
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+<div class="w-px flex-grow bg-gray-200 dark:bg-gray-700"></div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-sm font-normal text-text-secondary-light dark:text-text-secondary-dark">October 26, 9:15 AM</p>
+<p class="text-base font-medium text-text-primary-light dark:text-text-primary-dark">Provider has arrived and started the job.</p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="flex gap-4">
+<div class="absolute left-0 top-0 flex h-full flex-col items-center">
+<div class="z-10 flex size-5 shrink-0 items-center justify-center rounded-full bg-primary">
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+<div class="w-px flex-grow bg-gray-200 dark:bg-gray-700"></div>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-sm font-normal text-text-secondary-light dark:text-text-secondary-dark">October 26, 1:30 PM</p>
+<p class="text-base font-medium text-text-primary-light dark:text-text-primary-dark">Day 1 Complete: Living room and kitchen finished.</p>
+<div class="mt-2 grid grid-cols-3 gap-2">
+<div class="aspect-square rounded-lg bg-cover bg-center" data-alt="Clean kitchen counter" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCy_iP32ICHrlvrKnmBHaGwbJPvMTrtwznWRQkQrXT8ou0EY1-YQHDFg7ZLN2_xahAx8Vv2c2FdBNTyp_PGedz389ncnA5PdtJGwuM46cD1WCW-l53B_VO_odtZqT5i_UQVMIIzTbAL43A5v-gfYgUWXO2mSbySZi-pJwjiELXxMf1kerjt2CJGEIuz2pULkf2qUA5KwBkypq1AIfzxwXItY9Rdvl_w31v6yq_Ylt4FXeT61A1YQgyFvBmHZKdAyA0y_ipb16rI-Q')"></div>
+<div class="aspect-square rounded-lg bg-cover bg-center" data-alt="Sparkling clean living room floor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgHxeXGDU90YEhDsVrHaq0pGjMsYq7-WBxWMU-fD0sCEmZSv0AHHvWJ1M2wUwQYvUlMFnZ1YMyzbhuVPEGstEejwd3kwDjH9h4rsIhAE0k9p6kjglP05n8bldXU--RB-3QGp4SwEMZ8OdBMM0zsaevsPO1HNmzFcUlS2zv7sBlWPkvJTf6owe_9xwprcKTkePwssYkEH-TWcQ5vozeaoW9p-vrXylwlNSK9Y6HXHtDFvXZmybbRFn7k0Fu1lojwkmY7Y3nF52rTg')"></div>
+</div>
+</div>
+</div>
+<!-- Timeline Empty State Example -->
+<!--
+            <div class="flex flex-col items-center justify-center gap-2 py-8 text-center">
+              <span class="material-symbols-outlined text-4xl text-text-secondary-light dark:text-text-secondary-dark">history</span>
+              <p class="font-medium text-text-primary-light dark:text-text-primary-dark">No updates yet</p>
+              <p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">The provider will post updates here once they begin.</p>
+            </div>
+            -->
+</div>
+</div>
+<!-- Service Location Card -->
+<div class="flex items-start gap-4 rounded-xl bg-card-light p-5 shadow-sm dark:bg-card-dark">
+<div class="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex flex-col">
+<p class="text-base font-semibold text-text-primary-light dark:text-text-primary-dark">Location</p>
+<p class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark">123 Market St, San Francisco, CA 94103</p>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<div class="sticky bottom-0 mt-auto flex flex-col gap-3 bg-card-light/80 p-4 pt-3 backdrop-blur-sm dark:bg-card-dark/80">
+<button class="flex h-12 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-sm">Mark as Complete</button>
+<button class="flex h-12 w-full items-center justify-center rounded-xl px-6 text-base font-bold text-primary dark:text-primary">Get Help</button>
+</div>
+</div>
+</body></html>

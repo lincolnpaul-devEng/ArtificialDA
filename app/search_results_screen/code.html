@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Provider Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "secondary": "#28a745",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative w-full max-w-md mx-auto min-h-screen flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar & Search -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm pt-4">
+<div class="flex items-center px-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-200 flex size-12 shrink-0 items-center -ml-3">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Plumbers in San Francisco</h1>
+<div class="flex size-12 shrink-0 items-center justify-end"></div>
+</div>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm bg-white dark:bg-slate-800">
+<div class="text-slate-500 dark:text-slate-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-2 text-base font-normal leading-normal" placeholder="Search for services" value="Plumbers"/>
+<div class="flex items-center justify-center pr-4">
+<button class="flex cursor-pointer items-center justify-center rounded-lg bg-transparent text-slate-500 dark:text-slate-400 h-auto">
+<span class="material-symbols-outlined text-2xl">cancel</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+</header>
+<main class="flex flex-col">
+<!-- Segmented Buttons (View Toggle) -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 dark:has-[:checked]:text-slate-100 text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal transition-all">
+<span class="truncate">List View</span>
+<input checked="" class="invisible w-0" name="view-toggle" type="radio" value="List View"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-900 has-[:checked]:shadow-sm has-[:checked]:text-slate-900 dark:has-[:checked]:text-slate-100 text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal transition-all">
+<span class="truncate">Map View</span>
+<input class="invisible w-0" name="view-toggle" type="radio" value="Map View"/>
+</label>
+</div>
+</div>
+<!-- Chips (Filters) -->
+<div class="flex gap-2 p-4 pt-0 overflow-x-auto">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 pl-4 pr-3 text-primary dark:text-sky-300">
+<p class="text-sm font-medium leading-normal">Price</p>
+<span class="material-symbols-outlined text-xl">arrow_drop_down</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 pl-4 pr-3 shadow-sm">
+<p class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal">Rating 4.5+</p>
+<span class="material-symbols-outlined text-xl text-slate-600 dark:text-slate-400">close</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 pl-4 pr-3 shadow-sm">
+<p class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal">Distance</p>
+<span class="material-symbols-outlined text-xl text-slate-600 dark:text-slate-400">arrow_drop_down</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 pl-4 pr-3 shadow-sm">
+<p class="text-slate-800 dark:text-slate-300 text-sm font-medium leading-normal">Availability</p>
+<span class="material-symbols-outlined text-xl text-slate-600 dark:text-slate-400">arrow_drop_down</span>
+</button>
+</div>
+<!-- Provider Cards Section -->
+<div class="flex flex-col gap-4 px-4 pb-4">
+<!-- Provider Card 1 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-slate-800 p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 flex-col gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Pipe Masters Inc.</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Plumbing Services</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">4.9 <span class="font-normal">(212 reviews)</span></p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">1.5 mi away • Starts at $80</p>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-shrink-0" data-alt="Photo of a plumber from Pipe Masters Inc." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD477AjJRUqWwQ_b5rYsmxzYhVTCipGXhsn05CanGuMHakUJ_HmB_7Hj002407oxFrdx9I1p8LuqngpWBzeNZGJ31lp95Ln92k_9IDILmmH9p4ja2pMqqqzreRZoJMpPHpUdf_1wwGvGgDKj5u1xeKJRdAIv1HxcH34pUuc0-xJGoGU0-4ZKhZ8xnGPFT3ejnweSBn27IzYDXXA6vzefqTYX0sLDRYh2JzbZq0AhmT23HLbf8BRcrUrtMmam3KEm5ZKgK2Wytkyfg");'></div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">calendar_today</span>
+<p class="text-secondary text-sm font-medium">Available Today</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">View Profile</span>
+</button>
+</div>
+</div>
+<!-- Provider Card 2 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-slate-800 p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 flex-col gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">FlowFix Plumbers</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Emergency Plumbing</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">4.8 <span class="font-normal">(158 reviews)</span></p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">2.1 mi away • Starts at $95</p>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-shrink-0" data-alt="A smiling plumber holding a wrench." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiOvYRDlWHxAQQp4Lt-5KHTq7KzO8kZVXZJdrfhtx6VLFfoC_XWm2sY_kSkb-TdO_WTsRrf0wmMwaSAp82u943qjQDd8fenYf2QSzSnKDXSPrFBpmqz84LM2jESU7WS9M4xNJhNJfqNWcnf0OHpbKcXwXiYI-bAEAveCRBO3KWa2WZhKjR2T8QpYsmSPtr8Gj7h4pkZBCoSKyr2f0BAhBgcZ6au_Kk3o4FKX2bFetKor56hGENAQxcvPN-8CXodoPBboXY8IPP8g");'></div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-500 text-xl">calendar_month</span>
+<p class="text-slate-500 text-sm font-medium">Available from Tomorrow</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary/20 text-primary dark:bg-primary/30 dark:text-sky-300 text-sm font-medium leading-normal">
+<span class="truncate">View Profile</span>
+</button>
+</div>
+</div>
+<!-- Provider Card 3 -->
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-slate-800 p-4 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-1 flex-col gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">SF Drain Experts</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Drain Cleaning &amp; Repair</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">4.9 <span class="font-normal">(301 reviews)</span></p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">0.8 mi away • Starts at $70</p>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg flex-shrink-0" data-alt="Plumbing equipment and tools." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBaZ9IDtvPRQw-PBZdQR0RodWsxie-qHJ2f7PNycYieZVyVCed0m80ZJcY6A81gfrgTU-aJKaZrSaLlmebMi7fEqkYQlJxg3MSXwb5fwONy6aLAOBNlY9m7uFsvL-s1d2RGZEdHtl4djEHg2OywRCS8JeRFfYXF44zMA4Gm7K0sA8HJm6oWTF6nHlNye2veFaYdSX2CLZ-OqFTahvJQnKDQxqBypojHrrQ-XHSGBct_vzTixvUGpn7HxZDbz3fCfj6yXFrtQ1yuUw");'></div>
+</div>
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">calendar_today</span>
+<p class="text-secondary text-sm font-medium">Available Today</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary/20 text-primary dark:bg-primary/30 dark:text-sky-300 text-sm font-medium leading-normal">
+<span class="truncate">View Profile</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
