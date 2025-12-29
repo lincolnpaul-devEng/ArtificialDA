@@ -7,3 +7,4 @@ python-weather
 googlemaps
 python-dotenv
 Flask
+gunicorn
